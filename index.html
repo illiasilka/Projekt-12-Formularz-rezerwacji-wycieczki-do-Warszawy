@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body background=15b7179a4088749c786988d15cc9f9e3.jpg>
+    <h1>Formularz</h1>
+    <form action="#" method="post"></form>
+    <label for="imie">Imię:</label><br>
+    <input type="text" id="imie" name="imie"><br><br>
+
+    <label for="nazwisko">Nazwisko:</label><br>
+    <input type="text" id="nazwisko" name="nazwisko"><br><br>
+
+    <label for="data">Data urodzenia:</label><br><br>
+    <input type="date" id="data" name="data"><br><br>
+
+    <label for="tel">Nr tel:</label><br> 
+    <input type="tel" id="tel" name="tel"><br><br>
+
+    <label for="mail">Mail:</label><br>
+    <input type="email" id="mail" name="mail"><br><br>
+
+    <label for="miejsce">Wybierz miejsce:</label><br>
+    <select id="miejsce" name="miejsce">
+        <option value="">-- Wybierz --</option> 
+        <option value="lazienki">Łazienki Królewskie</option>
+        <option value="palac">Pałac Kultury</option>
+        <option value="stadion">Stadion Narodowy</option>
+        <option value="muzeum">Muzeum Wojska Polskiego</option>
+    </select><br><br>
+    <p>Płeć</p>
+   
+    <input type="radio" id="mezczyzna" name="plec" value="M" checked>
+    <label for="mezczyzna">M</label><br>
+    
+    <input type="radio" id="kobieta" name="plec" value="K">
+    <label for="kobieta">K</label><br>
+    
+    <input type="radio" id="nie_wiem" name="plec" value="NW" >
+    <label for="nie_wiem">NW</label>
+    <br><br>
+    <p>Jedzenie:</p>
+   
+    <input type="checkbox" id="pizza" name="jedzenie" value="pizza" checked>
+    <label for="pizza">Pizza</label><br>
+   
+    <input type="checkbox" id="mc" name="jedzenie" value="McDonald">
+    <label for="mc">McDonald</label><br>
+    
+    <input type="checkbox" id="kfc" name="jedzenie" value="KFC">
+    <label for="kfc" name="jedzenie">KFC</label><br>
+   
+    <input type="checkbox" id="burger" name="jedzenie" value="Burger">
+    <label for="burger">Burger</label><br>
+   
+    <textarea 
+    name="uwagu" 
+    id="uwagi" 
+    placeholder="Wpisz uwagi" 
+    cols="30" 
+    rows="15"
+    maxlength="200">
+    </textarea><br><br>
+
+    <input type="submit" value="Wyślij">
+    <input type="reset" value="Wyczyść">
+</body>
+</html>
